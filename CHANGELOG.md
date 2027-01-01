@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0](https://github.com/fortytwoservices/swaggerimporter/compare/v1.0.0...v1.1.0) (2027-01-01)
+
+
+### Features
+
+* update golang version ([#102](https://github.com/fortytwoservices/swaggerimporter/issues/102)) ([e38d908](https://github.com/fortytwoservices/swaggerimporter/commit/e38d90806d4deacc817dd4013dfe3ac40ad842c3))
+
+
+### Bug Fixes
+
+* **deps:** resolve Go dependency compatibility ([#149](https://github.com/fortytwoservices/swaggerimporter/issues/149)) ([35aa5d2](https://github.com/fortytwoservices/swaggerimporter/commit/35aa5d2461745cc6cc7e6f4cc286a4dd100a5291))
+* **release-please:** use GitHub token ([#147](https://github.com/fortytwoservices/swaggerimporter/issues/147)) ([4488c6f](https://github.com/fortytwoservices/swaggerimporter/commit/4488c6f94a6c128fe651bb09a01b9e91b62e6ac5))
+
 ## 1.0.0 (2025-12-19)
 
 
